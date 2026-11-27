@@ -378,3 +378,9 @@ This section supplements the maintainer-authored README above. The original text
 - Redirecting an urge to browse social media into a focused task
 - Using a cooldown session to interrupt repeated distraction
 - Tracking which productive activities help maintain focus
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
