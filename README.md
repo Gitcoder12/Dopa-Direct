@@ -1,5 +1,29 @@
 # 🧠 Dopa-Direct
 
+<!-- BOOK-NAV-START -->
+## Contents
+
+| Chapter | Type |
+|---|---|
+| 01 · [Why Dopa-Direct?](#why-dopa-direct) | Chapter |
+| 02 · [✨ Features](#features) | Chapter |
+| 03 · [🎯 Urge Interception](#urge-interception) | Section |
+| 04 · [🔒 Focus Lock](#focus-lock) | Section |
+| 05 · [🔥 Streak Engine](#streak-engine) | Section |
+| 06 · [📊 Analytics Dashboard](#analytics-dashboard) | Section |
+| 07 · [🏆 Achievement Engine](#achievement-engine) | Section |
+| 08 · [🧭 Attention Guardian](#attention-guardian) | Section |
+| 09 · [🎯 Adaptive Redirector](#adaptive-redirector) | Section |
+| 10 · [🕹 Example Session](#example-session) | Chapter |
+| 11 · [📊 Example Dashboard](#example-dashboard) | Chapter |
+| 12 · [🔒 Privacy First](#privacy-first) | Chapter |
+| 13 · [Dopa-Direct Does NOT:](#dopa-direct-does-not) | Section |
+| 14 · [Dopa-Direct Does:](#dopa-direct-does) | Section |
+<!-- BOOK-NAV-END -->
+
+---
+
+
 > Break the loop. Redirect the impulse. Build instead.
 
 Dopa-Direct is a zero-dependency, open-source Python toolkit that helps users interrupt instant-gratification habits and redirect attention toward meaningful work.
@@ -379,8 +403,3 @@ This section supplements the maintainer-authored README above. The original text
 - Using a cooldown session to interrupt repeated distraction
 - Tracking which productive activities help maintain focus
 
----
-
-## Repository navigation
-
-[Alphabetical file index](FILE_INDEX.md)
